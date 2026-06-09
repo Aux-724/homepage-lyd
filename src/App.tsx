@@ -1,6 +1,7 @@
 import {
   Award,
   BookOpen,
+  Briefcase,
   Download,
   ExternalLink,
   FileText,
@@ -84,6 +85,14 @@ const services = [
   },
 ];
 
+const experiences = [
+  {
+    role: 'Research Intern',
+    organization: 'Shanghai AI Laboratory',
+    period: 'June 2026 - Present',
+  },
+];
+
 const skillGroups = [
   {
     label: 'Programming',
@@ -102,6 +111,7 @@ const skillGroups = [
 const navItems = [
   { label: 'Research', href: '#research' },
   { label: 'Publications', href: '#publications' },
+  { label: 'Experience', href: '#experience' },
   { label: 'CV', href: '#cv' },
   { label: 'Notes', href: '#notes' },
   { label: 'Teaching', href: '#teaching' },
@@ -226,6 +236,30 @@ function App() {
                     PDF
                     <ExternalLink size={15} aria-hidden="true" />
                   </a>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section-band light" id="experience">
+          <div className="container two-column compact" data-window-title="Experience">
+            <div>
+              <p className="section-kicker">Experience</p>
+              <h2>Research experience</h2>
+            </div>
+            <div className="timeline">
+              {experiences.map((item) => (
+                <article className="timeline-item" key={`${item.role}-${item.organization}`}>
+                  <div>
+                    <span>{item.period}</span>
+                    <h3>{item.role}</h3>
+                    <p>{item.organization}</p>
+                  </div>
+                  <p>
+                    <Briefcase size={17} aria-hidden="true" />
+                    Research Intern
+                  </p>
                 </article>
               ))}
             </div>
