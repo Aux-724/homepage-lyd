@@ -128,7 +128,7 @@ function App() {
 
       <main id="top">
         <section className="hero section-band">
-          <div className="container hero-grid">
+          <div className="container hero-grid" data-window-title="About Yidong Luo">
             <div className="hero-copy">
               <p className="eyebrow">Data Science Ph.D. Student</p>
               <h1>Yidong Luo</h1>
@@ -178,7 +178,7 @@ function App() {
         </section>
 
         <section className="section-band light" id="research">
-          <div className="container two-column">
+          <div className="container two-column" data-window-title="Research Interests">
             <div>
               <p className="section-kicker">Research</p>
               <h2>Optimization for discovery and intelligent systems</h2>
@@ -200,7 +200,7 @@ function App() {
         </section>
 
         <section className="section-band" id="publications">
-          <div className="container">
+          <div className="container" data-window-title="Publications">
             <div className="section-heading-row">
               <div>
                 <p className="section-kicker">Publications</p>
@@ -233,7 +233,7 @@ function App() {
         </section>
 
         <section className="section-band light" id="cv">
-          <div className="container note-layout">
+          <div className="container note-layout" data-window-title="Curriculum Vitae">
             <div>
               <p className="section-kicker">CV</p>
               <h2>Curriculum Vitae</h2>
@@ -254,7 +254,7 @@ function App() {
         </section>
 
         <section className="section-band" id="notes">
-          <div className="container note-layout">
+          <div className="container note-layout" data-window-title="Notes">
             <div>
               <p className="section-kicker">Notes</p>
               <h2>Convex Optimization Notes</h2>
@@ -275,7 +275,7 @@ function App() {
         </section>
 
         <section className="section-band light" id="teaching">
-          <div className="container two-column compact">
+          <div className="container two-column compact" data-window-title="Teaching">
             <div>
               <p className="section-kicker">Teaching</p>
               <h2>Course activity</h2>
@@ -296,7 +296,7 @@ function App() {
         </section>
 
         <section className="section-band" id="service">
-          <div className="container two-column compact">
+          <div className="container two-column compact" data-window-title="Academic Service">
             <div>
               <p className="section-kicker">Service</p>
               <h2>Academic service</h2>
@@ -319,7 +319,7 @@ function App() {
         </section>
 
         <section className="section-band light">
-          <div className="container two-column compact">
+          <div className="container two-column compact" data-window-title="Background">
             <div>
               <p className="section-kicker">Background</p>
               <h2>Education and tools</h2>
@@ -355,7 +355,7 @@ function App() {
       </main>
 
       <footer className="site-footer" id="contact">
-        <div className="container footer-grid">
+        <div className="container footer-grid" data-window-title="Contact">
           <div>
             <h2>Yidong Luo</h2>
             <p>Ph.D. student in Data Science at CUHK-Shenzhen.</p>
