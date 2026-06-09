@@ -1,4 +1,5 @@
 import {
+  Award,
   BookOpen,
   Download,
   ExternalLink,
@@ -25,24 +26,20 @@ type ResearchArea = {
 
 const researchAreas: ResearchArea[] = [
   {
-    title: 'Learning to Optimize',
+    title: 'Combinatorial Optimization',
     description:
-      'Machine learning approaches that improve optimization problem solving and solver behavior.',
+      'Learning-based and classical methods for modeling, solving, and evaluating discrete optimization problems.',
   },
   {
-    title: 'LLMs for Optimization',
+    title:
+      'Bayesian Optimization and Bandit Methods for Black-box Optimization and Scientific Discovery',
     description:
-      'Using large language models to reason about, enhance, and solve complex optimization problems.',
+      'Sample-efficient decision-making methods for expensive black-box systems and scientific workflows.',
   },
   {
-    title: 'Bayesian Optimization',
+    title: 'Optimization for Large-scale Foundation Model Training and Agentic Systems',
     description:
-      'Automatic configuration of combinatorial optimization solvers across diverse problem instances.',
-  },
-  {
-    title: 'Reinforcement Learning',
-    description:
-      'Sequential decision-making methods for learning-based combinatorial optimization workflows.',
+      'Optimization methods that improve scalable model training, inference-time behavior, and agentic systems.',
   },
 ];
 
@@ -76,6 +73,17 @@ const teaching = [
   },
 ];
 
+const services = [
+  {
+    role: 'Gold Reviewer',
+    venue: 'ICML 2026',
+  },
+  {
+    role: 'Reviewer',
+    venue: 'NeurIPS 2026',
+  },
+];
+
 const skillGroups = [
   {
     label: 'Programming',
@@ -94,8 +102,10 @@ const skillGroups = [
 const navItems = [
   { label: 'Research', href: '#research' },
   { label: 'Publications', href: '#publications' },
+  { label: 'CV', href: '#cv' },
   { label: 'Notes', href: '#notes' },
   { label: 'Teaching', href: '#teaching' },
+  { label: 'Service', href: '#service' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -132,6 +142,10 @@ function App() {
                   <Mail size={18} aria-hidden="true" />
                   Email
                 </a>
+                <a className="button" href="./cv.pdf" target="_blank" rel="noreferrer">
+                  <FileText size={18} aria-hidden="true" />
+                  CV
+                </a>
                 <a className="button" href="https://github.com/Aux-724" target="_blank" rel="noreferrer">
                   <Github size={18} aria-hidden="true" />
                   GitHub
@@ -167,11 +181,11 @@ function App() {
           <div className="container two-column">
             <div>
               <p className="section-kicker">Research</p>
-              <h2>Optimization, learning, and solver intelligence</h2>
+              <h2>Optimization for discovery and intelligent systems</h2>
               <p className="section-intro">
-                My research focuses on optimization methods and machine learning, especially
-                learning to optimize, LLMs for optimization, Bayesian optimization, and
-                reinforcement learning for combinatorial optimization.
+                My research interests include combinatorial optimization, Bayesian optimization
+                and bandit methods for black-box optimization and scientific discovery, and
+                optimization for large-scale foundation model training and agentic systems.
               </p>
             </div>
             <div className="research-grid">
@@ -218,7 +232,28 @@ function App() {
           </div>
         </section>
 
-        <section className="section-band light" id="notes">
+        <section className="section-band light" id="cv">
+          <div className="container note-layout">
+            <div>
+              <p className="section-kicker">CV</p>
+              <h2>Curriculum Vitae</h2>
+              <p className="section-intro">
+                A current PDF version of my curriculum vitae is available for academic and
+                research-related reference.
+              </p>
+            </div>
+            <a className="note-download" href="./cv.pdf" target="_blank" rel="noreferrer">
+              <FileText size={26} aria-hidden="true" />
+              <span>
+                <strong>Open CV</strong>
+                <small>Curriculum Vitae PDF</small>
+              </span>
+              <Download size={20} aria-hidden="true" />
+            </a>
+          </div>
+        </section>
+
+        <section className="section-band" id="notes">
           <div className="container note-layout">
             <div>
               <p className="section-kicker">Notes</p>
@@ -239,7 +274,7 @@ function App() {
           </div>
         </section>
 
-        <section className="section-band" id="teaching">
+        <section className="section-band light" id="teaching">
           <div className="container two-column compact">
             <div>
               <p className="section-kicker">Teaching</p>
@@ -254,6 +289,29 @@ function App() {
                     <p>{item.role}</p>
                   </div>
                   <p>{item.place}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="section-band" id="service">
+          <div className="container two-column compact">
+            <div>
+              <p className="section-kicker">Service</p>
+              <h2>Academic service</h2>
+            </div>
+            <div className="timeline">
+              {services.map((item) => (
+                <article className="timeline-item" key={`${item.role}-${item.venue}`}>
+                  <div>
+                    <span>{item.venue}</span>
+                    <h3>{item.role}</h3>
+                  </div>
+                  <p>
+                    <Award size={17} aria-hidden="true" />
+                    Conference Review
+                  </p>
                 </article>
               ))}
             </div>
